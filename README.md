@@ -4,7 +4,7 @@ Binary classification of real vs. AI-generated images using contrastive learning
 
 ## Overview
 
-This project explores three contrastive learning strategies for detecting Stable Diffusion-generated images, all built on a dual-branch architecture that fuses spatial (EfficientNet-B4) and frequency (DCT) features.
+This project explores three contrastive learning strategies for detecting Stable Diffusion and gemini model generated images, all built on a dual-branch architecture that fuses spatial (EfficientNet-B4) and frequency (DCT) features.
 
 | Notebook | Loss Objective | Internal Acc | External Acc (CIFAKE) | Internal ROC-AUC | External ROC-AUC |
 |---|---|---|---|---|---|
