@@ -53,4 +53,3 @@ Each notebook is self-contained and follows the same structure:
 2. Run all cells — the dataset builder copies images into `train/val/test` splits on first run.
 3. Phase 1 saves `supcon_encoder_freq.pth` (best contrastive checkpoint).
 4. Phase 2 saves `classification_model_*.pth` and `deployment_config.json`.
-
